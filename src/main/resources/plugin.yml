@@ -1,0 +1,32 @@
+name: KuzyaSpawn
+version: 1.2.0
+softdepend: [KuzyaRegions]
+main: ru.kuzya.spawn.KuzyaSpawn
+api-version: '1.21'
+description: Спавн в отдельном мире и случайная телепортация через портал
+commands:
+  rtp:
+    description: Случайная телепортация в основной мир (админ)
+    aliases: [randomtp]
+    usage: /rtp [ник] | /rtp zone add [радиус]
+  spawn:
+    description: Телепорт на спавн
+    usage: /spawn
+  setspawn:
+    description: Установить точку спавна (админ)
+    usage: /setspawn
+  exit:
+    description: Выйти из мира гайдов
+    usage: /exit
+  guides:
+    description: Мир гайдов
+    usage: /guides
+  setguides:
+    description: Точка входа в мир гайдов (админ)
+    usage: /setguides
+permissions:
+  kuzyaspawn.bypass:
+    description: Можно строить и взаимодействовать в мире-спавне
+    default: op
+  kuzyaspawn.admin:
+    default: op
